@@ -1,0 +1,31 @@
+{
+    "name": "vicistack/contact-center-kpis",
+    "description": "Contact Center KPIs: The Complete Guide to Metrics That Matter",
+    "type": "library",
+    "license": "MIT",
+    "keywords": [
+        "vicidial",
+        "asterisk",
+        "call-center",
+        "voip",
+        "predictive-dialer",
+        "contact",
+        "center",
+        "kpis"
+    ],
+    "homepage": "https://vicistack.com/blog/contact-center-kpis/",
+    "authors": [
+        {
+            "name": "ViciStack",
+            "homepage": "https://vicistack.com"
+        }
+    ],
+    "require": {
+        "php": ">=7.4"
+    },
+    "autoload": {
+        "psr-4": {
+            "ViciStack\\ContactCenterKpis\\": "src/"
+        }
+    }
+}
